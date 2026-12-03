@@ -12,6 +12,7 @@ import { jsonLd, movieLd, pageMetadata, websiteLd } from "@/lib/seo";
 import { SITE_EN, SITE_NAME, SITE_SUB, SITE_TAGLINE, archiveNetworkUrl, otherArchives } from "@/lib/site";
 import { FEATURED, HOME_HEADLINE } from "@/lib/siteConfig";
 import { CoupangCard } from "@/components/CoupangCard";
+import { YoutubeSignal } from "@/components/YoutubeSignal";
 
 export const metadata: Metadata = pageMetadata({
   title: SITE_NAME,
@@ -182,6 +183,9 @@ export default function HomePage() {
               <p className="mt-3 text-sm text-gold">아카이브 열기 →</p>
             </a>
           ))}
+        </div>
+        <div className="mt-4">
+          <YoutubeSignal variant="card" />
         </div>
       </section>
     </div>
